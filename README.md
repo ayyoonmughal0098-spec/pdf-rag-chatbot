@@ -1,2 +1,12 @@
-# pdf-rag-chatbot
-A simple PDF Q&amp;A Chatbot built with Python, Streamlit and Gemini AI. Upload any PDF and ask questions from it using RAG (Retrieval-Augmented Generation).
+# 📄 PDF RAG Chatbot
+
+A simple PDF Q&A Chatbot built with Python, Streamlit and Google Gemini AI.
+
+## Features
+- Upload any PDF
+- Ask questions from PDF content
+- Uses RAG to find relevant paragraph and answer
+
+## How to Run
+pip install -r requirements.txt
+streamlit run app.py
